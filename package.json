@@ -1,0 +1,30 @@
+{
+  "name": "chloe-whatsapp-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check lib/media.js && node --check lib/providers.js && node --check lib/downloader.js && node --check lib/sound-sticker.js && node --check lib/sticker-audio-patch.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.3.0",
+    "node-webpmux": "^3.2.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6",
+    "youtube-dl-exec": "^3.1.20"
+  },
+  "allowScripts": {
+    "youtube-dl-exec@3.1.20": true,
+    "ffmpeg-static@5.3.0": true,
+    "@whiskeysockets/baileys@6.7.24": true,
+    "protobufjs@7.6.6": true
+  }
+}
